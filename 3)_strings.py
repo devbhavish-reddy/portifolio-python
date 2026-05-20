@@ -1,7 +1,7 @@
 # TODO: STRINGS IN PYTHON
 
 name = "Bhavish"
-# anything which is enclosed in quotes is called a string, and when i say anything its really anything
+# anything which is enclosed in quotes is called a string, 
 
 
 
